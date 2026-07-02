@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Did My Toys Go? — A Click &amp; Point Story</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23ffd27a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="game-header">
+      <h1>Where Did My Toys Go?</h1>
+      <div class="controls">
+        <button id="mute-btn" class="icon-btn" aria-label="Mute sound" type="button">🔊</button>
+      </div>
+    </header>
+
+    <div id="stage-wrap">
+      <div id="stage"></div>
+      <div id="flash"></div>
+      <div id="start-overlay">
+        <h2>Where Did My Toys Go?</h2>
+        <p>
+          Milo can't find his toys anywhere in the living room. Click around each scene
+          to explore — some things just react, others will pull you somewhere new
+          entirely. Follow the story from the living room floor... to the edge of a star.
+        </p>
+        <button id="start-btn" type="button">Begin the Story</button>
+      </div>
+    </div>
+
+    <div id="text-panel">
+      <h2 id="scene-title" class="fade-swap"></h2>
+      <p id="scene-text" class="fade-swap"></p>
+      <div id="restart-row">
+        <button id="restart-btn" type="button">Play Again</button>
+      </div>
+    </div>
+
+    <p class="hint">Click the glowing spots in the scene to look closer, explore, or move on.</p>
+  </div>
+
+  <script src="scenes.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
